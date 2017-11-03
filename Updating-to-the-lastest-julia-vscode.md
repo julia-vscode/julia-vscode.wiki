@@ -14,17 +14,11 @@ Note that the `master` versions of `julia-vscode` may be less/more stable than t
 
 This explains how you can always use the latest ``master`` version of the extension.
 1. Make sure you have uninstalled the julia VS Code extension.
-2. Clone the repository with ``git clone --recursive https://github.com/JuliaEditorSupport/julia-vscode.git`` in the folder `~/.vscode/extensions`.
+2. Clone the repository with ``git clone https://github.com/JuliaEditorSupport/julia-vscode.git`` in the folder `~/.vscode/extensions`.
 3. Change into the ``julia-vscode`` folder.
-4. Execute ``npm install``.
-5. Execute ``npm run compile``.
+4. Execute ``npm run update2latest``.
 
-Whenever you want to update to the latest version of the extension, you need to execute the following commands:
-1. ``git pull``.
-2. ``git submodule init``.
-3. ``git submodule update``.
-4. ``npm install``.
-5. ``npm run compile``.
+Whenever you want to get the latest version of the extension, simply execute the command ``npm run update2latest``. That will pull the latest version from git (and handle the submodules properly) and compile the extension.
 
 # Option 3
 
