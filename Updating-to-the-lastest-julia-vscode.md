@@ -17,14 +17,14 @@ This explains how you can always use the latest ``master`` version of the extens
 2. Clone the repository with ``git clone --recursive https://github.com/JuliaEditorSupport/julia-vscode.git`` in the folder `~/.vscode/extensions`.
 3. Change into the ``julia-vscode`` folder.
 4. Execute ``npm install``.
-5. Execute ``npm run vscode:prepublish``.
+5. Execute ``npm run compile``.
 
 Whenever you want to update to the latest version of the extension, you need to execute the following commands:
 1. ``git pull``.
 2. ``git submodule init``.
 3. ``git submodule update``.
 4. ``npm install``.
-5. ``npm run vscode:prepublish``.
+5. ``npm run compile``.
 
 # Option 3
 
