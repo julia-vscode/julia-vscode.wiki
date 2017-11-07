@@ -1,6 +1,6 @@
 # Revise.jl
 
-If you want to load [Revise.jl]() in your ``.juliarc.jl`` file, you need to use the following formulation, not the one on the Revise.jl homepage:
+If you want to load [Revise.jl](https://github.com/timholy/Revise.jl) in your ``.juliarc.jl`` file, you need to use the following formulation, not the one on the Revise.jl homepage:
 ````julia
 atreplinit() do REPL
     @schedule begin
