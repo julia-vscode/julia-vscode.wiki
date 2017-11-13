@@ -16,7 +16,7 @@ end
 
 ## OhMyREPL.jl
 
-When sending code to the REPL, OhMyREPL.jl may intercept opening parentheses and autocomplete the closing parenthesis at the end of the same line. This means that if you execute code like this:
+When sending code to the REPL, [OhMyREPL.jl](https://github.com/KristofferC/OhMyREPL.jl) may intercept opening parentheses and autocomplete the closing parenthesis at the end of the same line. This means that if you execute code like this:
 
 ```julia
 string(1,
