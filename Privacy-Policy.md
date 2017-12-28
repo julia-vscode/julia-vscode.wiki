@@ -22,6 +22,8 @@ The default value for ``julia.enableTelemetry`` is ``true``, i.e. you have to ex
 
 The default value for ``julia.enableExtendedCrashReports`` is ``null``, which means that no extended error information is sent. You have to explicitly opt-in to extended crash report telemetry. Users will be prompted to make a choice for this setting in the UI.
 
+The default choices here are loosely inspired by the [Firefox Data Collection policy](https://wiki.mozilla.org/Firefox/Data_Collection).
+
 # Use of the collected data
 
 The collected data is used to improve the julia VS Code extension. We don't sell the information. We might sometimes publish anonymous statistics (for example number of users etc.)
