@@ -6,32 +6,21 @@ If you don't want to send any of this information to the team, please follow the
 
 # Collected data
 
-If either the ``julia.enableTelemetry`` or the ``julia.enableCrashReporter`` setting are configured to be ``true``, the following information is collected and sent to the development team:
+If the ``julia.enableTelemetry`` setting is configured to be ``true``, anonymous, non-identifying usage and error data is sent to the development team.
 
-* The unique VS Code machine id (``vscode.env.machineId``),
-* A unique VS Code session id (``vscode.env.sessionId``),
-* The version of VS Code (``vscode.version``),
-* The version of the julia extension,
-* Location information (city, state and country/region),
-* The client IP address,
-* Operating system and
-* Device type.
-
-When the ``julia.enableTelemetry`` setting is configured to be ``true``, the following additional information is collected and sent to the development team:
-
-* Usage data about features in the extension and
-* Performance measurements about operations in the extension.
-
-When the ``julia.enableCrashReporter`` setting is configured to be ``true``, the following additional information is collected and sent to the development team:
-
-* Exception type and message and
-* Stack traces. We try to remove identifying information from stack traces but some of the stack traces are collected by the underlying framework we use and might sometimes still contain identifying information.
+When the ``julia.enableExtendedCrashReports`` setting is configured to be ``true``, stack traces from errors in the extension are sent to the development team. Those stack traces can contain identifying information, for example filenames.
 
 This information is collected and sent via Azure Application Insights.
 
-# Configuring telemetry
+# Disabling telemetry
 
-The ``julia.enableTelemetry`` and ``julia.enableCrashReporter`` setting control whether the julia VS Code extension sends information to the development team. Note that changes to both settings only take effect *after* you have restarted VS Code.
+The ``julia.enableTelemetry`` setting controls whether any data is sent to the development team. If this setting is ``false``, no data will be sent. If you don't want any telemetry sent to the development team, make sure this setting is ``false``.
+
+# Default Opt-out and opt-in behavior
+
+The default value for ``julia.enableTelemetry`` is ``true``, i.e. you have to explicitly opt-out if you don't want the anonymous, non-identifying telemetry to be disabled.
+
+The default value for ``julia.enableExtendedCrashReports`` is ``null``, which means that no extended error information is sent. You have to explicitly opt-in to extended crash report telemetry. Users will be prompted to make a choice for this setting in the UI.
 
 # Use of the collected data
 
