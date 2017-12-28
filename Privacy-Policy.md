@@ -18,7 +18,7 @@ The ``julia.enableTelemetry`` setting controls whether any data is sent to the d
 
 # Default Opt-out and opt-in behavior
 
-The default value for ``julia.enableTelemetry`` is ``true``, i.e. you have to explicitly opt-out if you don't want the anonymous, non-identifying telemetry to be disabled.
+The default value for ``julia.enableTelemetry`` is ``true``, i.e. you have to explicitly opt-out if you want the anonymous, non-identifying telemetry to be disabled.
 
 The default value for ``julia.enableExtendedCrashReports`` is ``null``, which means that no extended error information is sent. You have to explicitly opt-in to extended crash report telemetry. Users will be prompted to make a choice for this setting in the UI.
 
