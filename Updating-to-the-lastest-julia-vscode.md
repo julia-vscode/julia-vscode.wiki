@@ -26,3 +26,8 @@ This explains how you can create a *.vsix file.
 1. Clone the repository with ``git clone --recursive https://github.com/JuliaEditorSupport/julia-vscode.git``.
 2. Execute ``npm install``.
 3. Execute ``vsce package``. If ``vsce`` is not on your system, you can install it with ``npm install -g vsce``.
+
+If you want to install the vsix file from the command line for testing run:
+1. Execute ``code --install-extension .\language-julia-*.vsix`` where * is the version created above.
+
+Note: If vsce fails with an an error similar to `Error: Command failed: npm list --production --parseable --depth=99999` ensure you are running the latest npm with `npm install npm@latest -g` and `npm update`
