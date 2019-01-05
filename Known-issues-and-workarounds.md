@@ -6,7 +6,7 @@ atreplinit() do REPL
     @schedule begin
         sleep(0.1)
         try
-            @eval using Revise
+            @async using Revise
         catch err
             warn("Could not load Revise.")
         end
