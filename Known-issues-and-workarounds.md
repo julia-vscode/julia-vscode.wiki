@@ -2,14 +2,13 @@
 
 If you want to load [Revise.jl](https://github.com/timholy/Revise.jl) in your `.julia/config/startup.jl` file, you need to use the following formulation, not the one on the [Revise.jl](https://github.com/timholy/Revise.jl) homepage:
 ```julia
-atreplinit() do REPL
-    @schedule begin
+atreplinit() do repl
+    @async try
         sleep(0.1)
-        try
-            @async using Revise
-        catch err
-            warn("Could not load Revise.")
-        end
+        @eval using Revise
+        @async Revise.wait_steal_repl_backend()
+    catch
+        @warn("Could not load Revise.")
     end
 end
 ```
