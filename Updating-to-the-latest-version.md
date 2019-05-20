@@ -1,8 +1,8 @@
 # Option 1
 
-To upgrade to the latest version inorder to enable new features/bug fixes before the next release:
+To upgrade to the latest version in order to enable new features/bug fixes before the next release:
 1. Make sure you have `git` installed.
-2. Find your `julia-vscode` install directory. On linux this is found in `~/.vscode/extensions` and should be similarly located on Mac/Windows. Enter the directory.
+2. Find your `julia-vscode` install directory. On Linux this is found in `~/.vscode/extensions` and should be similarly located on Mac/Windows. Enter the directory.
 3. Update the `julia-vscode` plugin by running `git pull`
 4. Update the `LanguageServer` Julia package by `cd scripts/languageserver/packages/LanguageServer` then `git pull`.
 5. Update the `CSTParser` Julia package by `cd ../CSTParser` then `git pull`.
@@ -30,4 +30,4 @@ This explains how you can create a *.vsix file.
 If you want to install the vsix file from the command line for testing run:
 1. Execute ``code --install-extension .\language-julia-*.vsix`` where * is the version created above.
 
-Note: If vsce fails with an an error similar to `Error: Command failed: npm list --production --parseable --depth=99999` ensure you are running the latest npm with `npm install npm@latest -g` and `npm update`
+Note: If `vsce` fails with an an error similar to `Error: Command failed: npm list --production --parseable --depth=99999` ensure you are running the latest npm with `npm install npm@latest -g` and `npm update`
