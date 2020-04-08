@@ -38,6 +38,8 @@ Author: [Iblis Lin](https://github.com/iblis17)
 
 ### Snippets for working with Literate.jl and RISE
 
+Author: [Kevin Bonham](http://github.com/kescobo)
+
 ```json
 {
 	"Rise slide": {
