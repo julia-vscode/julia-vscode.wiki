@@ -43,7 +43,7 @@ OhMyREPL.enable_autocomplete_brackets(false)
 ```
 ## Intellisense
 ### Disable intellisense in comments
-When using Literate.jl or Weave a lot of text is written into comment sections of a .jl document and the intellisense might be contraproductive here.
+When using Literate.jl or Weave a lot of text is written into comment sections of a .jl document and the intellisense might be counterproductive here.
 VS Code provides options that you can set to control this behavior. You can completely turn off suggestions in comments with this in your "settings.json" file:
 ```json
 {
