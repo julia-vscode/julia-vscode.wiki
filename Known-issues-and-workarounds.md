@@ -41,3 +41,18 @@ The workaround is to disable bracket autocompletion after you load OhMyREPL:
 ```julia
 OhMyREPL.enable_autocomplete_brackets(false)
 ```
+## Intellisense
+### Disable intellisense in comments
+When using Literate.jl or Weave a lot of text is written into comment sections of a .jl document and the intellisense might be contraproductive here.
+VS Code provides options that you can set to control this behavior. You can completely turn off suggestions in comments with this in your "settings.json" file:
+```json
+{
+    "editor.quickSuggestions": {
+        "comments": false
+    }
+}
+```
+Or you can configure suggestions to not accept a suggestion on enter (and thus only accept suggestions on hitting the tab key):
+```json
+{"editor.acceptSuggestionOnEnter": "off"}
+```
