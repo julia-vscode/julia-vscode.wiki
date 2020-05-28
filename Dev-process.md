@@ -23,7 +23,7 @@ We merge bug fixes, internal refactorings and small improvements continuously an
 We use the following milestones for PRs:
 - Next patch release (this will be labeled e.g. v0.15.x): these are PRs that can go out at any point with the next patch release of the extension. PRs that are labeled with this milestone are merged continuously by the release coordinator.
 - Next minor release (this will be labeled e.g. v0.16.0): these are user facing features. We will hold off merging them until we decide to do a minor release.
-- Backlog: these are explorations that won't be merged until they are assigned to a different milestone.
+- Triage: these are explorations that won't be merged until they are assigned to a different milestone.
 
 In the repos of our Julia packages, we use milestones that are labeled directly as "Next patch release" and "Next minor release" so that we don't have to create too many milestones too often.
 
