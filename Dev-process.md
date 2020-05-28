@@ -31,7 +31,9 @@ In terms of labels, every PR needs to have either a `Bug` or `Enhancement` label
 
 We use a label "Showstopper" if we have a PR that fixes a bug that affects a significant fraction of the user base and needs to go out as quickly as possible. We will use them very rarely. If we do have such a PR, all merging of PRs for anything else is blocked until we have shipped a new version to everyone that includes this bug fix PR.
 
-We assign each PR to the person responsible for this PR, i.e. the person assigned is "on the hook" for following up etc.
+We assign each PR to the person responsible for this PR, i.e. the person assigned is "on the hook" for following up etc. For PRs that are submitted by non core members, we assign a core team member to shepherd the PR through our process.
+
+When core team members open a PR, they should assign all labels and milestones. When a non-core contributor opens a PR, the first core person to handle the PR should assign _all_ labels and milestones that are needed.
 
 ## Issues
 
