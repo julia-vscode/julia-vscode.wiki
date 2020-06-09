@@ -5,6 +5,7 @@ This explains how you can always use the latest ``master`` version of the extens
 2. Clone the repository with `git clone https://github.com/julia-vscode/julia-vscode` in the folder `~/.vscode/extensions`.
 3. Change into the `julia-vscode` folder.
 4. Execute `npm run update2latest`.
+5. Execute `npm run webpack`.
 
 Whenever you want to get the latest version of the extension, simply execute the command `npm run update2latest` again. That will pull the latest version from git (and handle the submodules properly) and compile the extension.
 
