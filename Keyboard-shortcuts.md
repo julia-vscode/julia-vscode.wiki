@@ -8,4 +8,4 @@ There are various keybindings that run code:
 
 ## Replicating Juno shortcuts
 
-If you are used to the keyboard shortcuts in Juno, and wish to replicate them in VS-Code, add the entries [from here](https://gist.github.com/kescobo/3bc5416d83343ebe53da73813d4a61e6)to your custom keyboard shortcuts file.
+If you are used to the keyboard shortcuts in Juno, and wish to replicate them in VS-Code, add the entries [from here](https://gist.github.com/kescobo/3bc5416d83343ebe53da73813d4a61e6) to your custom keyboard shortcuts file (credit: Sebastian Pfitzner).
