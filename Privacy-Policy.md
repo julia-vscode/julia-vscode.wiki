@@ -14,7 +14,7 @@ This information is collected and sent via Azure Application Insights.
 
 # Disabling telemetry
 
-To not send any usage data or crash reports to the development team, set the ``julia.enableTelemetry`` and ``julia.enableCrashReporter`` setting to ``false``.
+To not send any usage data or crash reports to the development team, set the ``julia.enableTelemetry`` and ``julia.enableCrashReporter`` setting to ``false``. (To do so, search for the variable by name under Code->Preferences->Settings.)
 
 # Opt-in policy
 
