@@ -1,0 +1,3 @@
+The process to tag a new release is to run one of two npm scripts, called `tagminor` or `tagmajor`. We use minor version increases normally, so probably best to ignore `tagmajor`.
+
+Running that script will increase the version number and trigger the release process. One then also has to approve various environment gates in the GitHub workflow to push the builds out the pre-release and release channel of the extension.
